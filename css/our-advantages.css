@@ -8,8 +8,6 @@ display: none;
 
 .advantages-list{
     display: flex;
-    /* align-items: flex-start;
-    justify-content: flex-start; */
     flex-wrap: wrap;
     gap: 72px;
     height: 100%;
@@ -69,7 +67,6 @@ text-align: left;
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
-    text-align: center;
  }
 
 .advantages-item {

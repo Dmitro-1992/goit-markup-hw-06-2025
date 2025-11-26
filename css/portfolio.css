@@ -1,7 +1,11 @@
 
+.our-portfolio-section{
+    padding: 96px 16px;
+}
+
 .portfolio-container{
     min-width: 288px;
-    padding: 96px 16px;
+   
 }
 .our-portfolio-title{
     font-weight: 700;
