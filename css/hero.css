@@ -1,5 +1,8 @@
-
+.container-hero{
+min-width: 320px;
+}
 .hero {
+    min-width: 320px;
     max-width: 320px;
     margin: 0 auto;
     background-color: var(--navy-blue);
@@ -20,7 +23,7 @@
     color: var(--white);
     font-weight: 700;
     font-size: 36px;
-    line-height: 1.11;
+    line-height: 1.11; 
     letter-spacing: 0.02em;
     margin: 0 auto 72px;
     max-width: 216px;
@@ -49,7 +52,7 @@
 }
 .hero-button:hover,
 .hero-button:focus {
-    background-color: var(--white);
+    background-color: var(--ocean);
 
 }
 @media screen and (min-width: 768px){
@@ -93,4 +96,9 @@
 .hero-title {
 margin: 0 auto 48px;
  }
+.hero-button:hover,
+.hero-button:focus {
+background-color: var(--ocean);
+
+}
 }

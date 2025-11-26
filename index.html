@@ -185,15 +185,17 @@
 </section>
 <!-- #endregion our-advantages -->
 <!-- #region team --> 
-<section class="team hidden ">
+<section class="team">
 <div class="container team-container">
           <h2 class="our-team title">Our Team</h2>
 <ul class="team-list">
   <li class="team-item">
       <img 
-        src="./images/our-team/markguerrero1.jpg" 
+        src="./images/our-team/markguerrero-1x.jpg" 
+        srcset="./images/our-team/mark-guerrero-2x.jpg"
         alt="boy" 
-        width="264" 
+        width="264"
+        height="260px" 
       />
         <div class="team-div-padding">
           <h3 class="team-title">Mark Guerrero</h3>
@@ -232,9 +234,11 @@
   </li>
   <li class="team-item">
       <img
-          src="./images/our-team/tomford2.jpg"
+          src="./images/our-team/tom-ford-1x.jpg"
+          srcset="./images/our-team/tom-ford-2x.jpg"
           alt="boy"
           width="264"
+          height="260px"
       />
         <div class="team-div-padding">
           <h3 class="team-title">Tom Ford</h3>
@@ -273,9 +277,11 @@
   </li>
   <li class="team-item">
       <img
-          src="./images/our-team/camilagarcia3.jpg"
+          src="./images/our-team/camila-garcia-1x.jpg"
+          srcset="./images/our-team/camila-garcia-2x.jpg"
           alt="woman"
           width="264"
+          height="260px"
       />
         <div class="team-div-padding">
           <h3 class="team-title">Camila Garcia</h3>
@@ -313,10 +319,13 @@
         </div>
 </li>
   <li class="team-item">
+    
       <img
-          src="./images/our-team/danielwilson4.jpg"
+          src="./images/our-team/daniel-wilson-1x.jpg"
+          srcset="./images/our-team/daniel-wilson-2x.jpg"
           alt="boy" 
           width="264"
+          height="260px"
       />
         <div class="team-div-padding">
           <h3 class="team-title">Daniel Wilson</h3>
@@ -359,16 +368,48 @@
 <!-- #endregion team -->
 
 <!-- #region Our Portfolio -->
-<section class="our-portfolio-section hidden ">
-<div class="container">
-      <h2 class="our-portfolio title">Our Portfolio</h2>
+<section class="our-portfolio-section">
+<div class="container portfolio-container">
+      <h2 class="our-portfolio-title">Our Portfolio</h2>
 <ul class="portfolio-list">
 <li class="portfolio-item">
-  <div class="portfolio-overlay">
-    <img class="portfolio-images" src="./images/our-portfolio/1bankingapp.jpg" alt="banking app" width="360"/>
-      <p class="portfolio-overlay-text">
+<div class="portfolio-overlay">
+  <picture>
+        <source
+          media="(min-width: 1158px)"
+          srcset="
+            ./images/our-portfolio/banking-mobile-desktop-@1x.jpg  1x,
+            ./images/our-portfolio/banking-mobile-desktop-@2x.jpg  2x
+          "
+          width="360"
+          height="300" />
+        <source
+          media="(min-width: 768px)"
+          srcset="
+            ./images/our-portfolio/banking-mobile-tablet-@1x.jpg  1x,
+            ./images/our-portfolio/banking-mobile-tablet-@2x.jpg 2x
+          "
+          width="356"
+          height="300" />
+        <source
+          media="(max-width: 767px)"
+          srcset="
+            ./images/our-portfolio/banking-mobile-mobile-@1x.jpg   1x,
+            ./images/our-portfolio/banking-mobile-mobile-@2x.jpg   2x
+          " 
+          />
+        <img
+          class="portfolio-image"
+          src="./images/our-portfolio/banking-mobile-mobile-@1x.jpg
+          "
+          alt="cashless-payment"
+          width="288"
+          height="280"
+          loading="lazy" />
+     </picture>
+     <p class="portfolio-overlay-text">
           14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App 
-        </p>
+     </p>
 
   </div>
   <div class="padding-images">
@@ -377,9 +418,40 @@
 </div>
 </li>
 <li class="portfolio-item">
-  
-      <div class="portfolio-overlay">
-          <img class="portfolio-images" src="./images/our-portfolio/2cashlesspayment.jpg" alt="telephone" width="360"/>
+<div class="portfolio-overlay">
+  <picture>
+        <source
+          media="(min-width: 1158px)"
+          srcset="
+            ./images/our-portfolio/cashless-payment-desktop-@1x.jpg  1x,
+            ./images/our-portfolio/cashless-payment-desktop-@2x.jpg  2x
+          "
+          width="360"
+          height="300" />
+        <source
+          media="(min-width: 768px)"
+          srcset="
+            ./images/our-portfolio/cashless-payment-tablet-@1x.jpg  1x,
+            ./images/our-portfolio/cashless-payment-tablet-@2x.jpg  2x
+          "
+          width="356"
+          height="300" />
+        <source
+          media="(max-width: 767px)"
+          srcset="
+            ./images/our-portfolio/cashless-payment-mobile-@1x.jpg  1x,
+            ./images/our-portfolio/cashless-payment-mobile-@2x.jpg  2x
+          " 
+          />
+        <img
+          class="portfolio-image"
+          src="./images/our-portfolio/cashless-payment-mobile-@1x.jpg
+          "
+          alt="cashless-payment"
+          width="288"
+          height="280"
+          loading="lazy" />
+  </picture>
         <p class="portfolio-overlay-text">
           14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App 
         </p>
@@ -391,8 +463,41 @@
 </li>
 <li class="portfolio-item">
   
-      <div class="portfolio-overlay">
-        <img class="portfolio-images" src="./images/our-portfolio/3meditationApp.jpg" alt="macbook" width="360"/>
+<div class="portfolio-overlay">
+  <picture>
+          <source
+            media="(min-width: 1158px)"
+            srcset="
+              ./images/our-portfolio/meditation-App-desktop-@1x.jpg  1x,
+              ./images/our-portfolio/meditation-App-desktop-2@x.jpg  2x
+            "
+            width="360"
+            height="300" />
+          <source
+            media="(min-width: 768px)"
+            srcset="
+             ./images/our-portfolio/meditation-App-tablet-@1x.jpg   1x,
+             ./images/our-portfolio/meditation-App-tablet-@2x.jpg   2x
+            "
+            width="356"
+            height="300" />
+          <source
+            media="(max-width: 767px)"
+            srcset="
+              ./images/our-portfolio/meditation-App-mobile-@1x.jpg  1x,
+              ./images/our-portfolio/meditation-App-mobile-@2x.jpg  2x
+            " 
+            />
+          <img
+            class="portfolio-image"
+            src=" ./images/our-portfolio/meditation-App-mobile-@1x.jpg 
+            "
+            alt="Cashless Payment"
+            width="288"
+            height="280"
+            loading="lazy" />
+  </picture>
+         
         <p class="portfolio-overlay-text">
           14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App 
         </p>
@@ -404,8 +509,41 @@
 </li>
 <li class="portfolio-item">
   
-      <div class="portfolio-overlay">
-          <img class="portfolio-images" src="./images/our-portfolio/4taxiService.jpg" alt="TaxiService.jpg" width="360"/>
+<div class="portfolio-overlay">
+  <picture>
+          <source
+            media="(min-width: 1158px)"
+            srcset="
+              ./images/our-portfolio/taxi-service-desktop-@1x.jpg   1x,
+              ./images/our-portfolio/taxi-service-desktop-@2x.jpg   2x
+            "
+            width="360"
+            height="300" />
+          <source
+            media="(min-width: 768px)"
+            srcset="
+             ./images/our-portfolio/taxi-service-tablet-@1x.jpg   1x,
+             ./images/our-portfolio/taxi-service-tablet-@2x.jpg   2x
+            "
+            width="356"
+            height="300" />
+          <source
+            media="(max-width: 767px)"
+            srcset="
+              ./images/our-portfolio/taxi-service-mobile-@1x.jpg  1x,
+              ./images/our-portfolio/taxi-service-mobile-@2x.jpg  2x
+            " 
+            />
+          <img
+            class="portfolio-image"
+            src="./images/our-portfolio/taxi-service-mobile-@1x.jpg
+            "
+            alt="cashless-payment"
+            width="288"
+            height="280"
+            loading="lazy" />
+  </picture>
+         
         <p class="portfolio-overlay-text">
           14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App 
         </p>
@@ -417,8 +555,40 @@
 </li>
 <li class="portfolio-item">
   
-      <div class="portfolio-overlay">
-          <img class="portfolio-images" src="./images/our-portfolio/5screenIllustrations.jpg" alt="TravelApp.jpg" width="360"/>
+<div class="portfolio-overlay">
+  <picture>
+          <source
+            media="(min-width: 1158px)"
+            srcset="
+              ./images/our-portfolio/screen-Illustrations-@1x.jpg  1x,
+              ./images/our-portfolio/screen-Illustrations-@2x.jpg  2x
+            "
+            width="360"
+            height="300" />
+          <source
+            media="(min-width: 768px)"
+            srcset="
+             ./images/our-portfolio/screen-Illustrations-tablet-@1x.jpg  1x,
+             ./images/our-portfolio/screen-Illustrations-tablet-@2x.jpg  2x
+            "
+            width="356"
+            height="300" />
+          <source
+            media="(max-width: 767px)"
+            srcset="
+              ./images/our-portfolio/screen-Illustrations-mobile-@1x.jpg  1x,
+              ./images/our-portfolio/screen-Illustrations-mobile-@2x.jpg  2x
+            " 
+            />
+          <img
+            class="portfolio-image"
+            src="./images/our-portfolio/screen-Illustrations-mobile-@1x.jpg
+            "
+            alt="cashless-payment"
+            width="288"
+            height="280"
+            loading="lazy" />
+  </picture>
         <p class="portfolio-overlay-text">
           14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App 
         </p>
@@ -430,8 +600,41 @@
 </li>
 <li class="portfolio-item">
   
-      <div class="portfolio-overlay">
-          <img class="portfolio-images" src="./images/our-portfolio/6onlineCourses.jpg" alt="young woman" width="360"/>
+<div class="portfolio-overlay">
+ <picture>
+      <source
+        media="(min-width: 1158px)"
+        srcset="
+          ./images/our-portfolio/online-Courses-desktop-@1x.jpg  1x,
+          ./images/our-portfolio/online-Courses-desktop-@2x.jpg  2x
+        "
+        width="360"
+        height="300" />
+      <source
+        media="(min-width: 768px)"
+        srcset="
+          ./images/our-portfolio/online-Courses-tablet-@1x.jpg   1x,
+          ./images/our-portfolio/online-Courses-tablet-@2x.jpg   2x
+        "
+        width="356"
+        height="300" />
+      <source
+        media="(max-width: 767px)"
+        srcset="
+          ./images/our-portfolio/online-Courses-mobile-@1x.jpg  1x,
+          ./images/our-portfolio/online-Courses-mobile-@2x.jpg  2x
+        " 
+        />
+      <img
+        class="portfolio-image"
+        src="./images/our-portfolio/online-Courses-mobile-@1x.jpg
+        "
+        alt="cashless-payment"
+        width="288"
+        height="280"
+        loading="lazy" />
+</picture>
+         
         <p class="portfolio-overlay-text">
           14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App 
         </p>
@@ -448,7 +651,7 @@
 </main>
 <!-- #region footer -->
 
-<footer class="footer hidden ">
+<footer class="footer">
     <div class="container footer-container">
     <div class="footer-logo">
        <a href="./index.html" class="logo  footer-logo">Web<span class="footer-studio">Studio</span></a>
@@ -498,7 +701,7 @@
   <label class="footer-label-subscribe">
   <input class="footer-input-subscribe" type="email" name="useremail" placeholder="E-mail">
   </label>
-    <button class="button-subscribe" type="submit">Subscribe
+      <button class="button-subscribe" type="submit">Subscribe
     <svg class="footer-icons-frame" width="24" height="24">
       <use href="./images/icons.svg#icon-frame"></use>
     </svg>
@@ -510,7 +713,7 @@
 </footer>
 <!-- #endregion footer -->
 <!-- #region popup   -->
-     <div class="backdrop hidden " data-modal>
+     <div class="backdrop" data-modal>
       <div class="modal">
         <button type="button" class="close-button" data-modal-close>
             <svg class="modal-icon-close" width="8" height="8">
@@ -562,9 +765,12 @@
             <use href="./images/icons.svg#icon-vector"></use>
         </svg>
     </span>
-      I accept the terms and conditions of the 
+
+      <span class="checkbox-text">
+        I accept the terms and conditions of the 
       <a href="#" class="modal-form-link" target="_blank">Privacy Policy</a></label>
       
+      </span>
  </div>
 
   

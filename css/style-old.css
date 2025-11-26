@@ -42,7 +42,7 @@
 
 /* #region stail */
 
-/* h1,
+h1,
 h2,
 h3,
 p {
@@ -104,20 +104,20 @@ line-height: 1.2;
 
 /* #region header */
 
-/* .page-header {
+.page-header {
 border-bottom: solid 1px #E7E9FC;
 box-shadow: 0 1px 6px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 2px 1px 0 rgba(46, 47, 66, 0.08);
 background-color: #fff;
 
-} */
+}
 
-/* .header-container {
+.header-container {
 display: flex;
 align-items: center;
-} */
+} 
 
 
-/* .header-nav {
+.header-nav {
 display: flex;
 align-items: center;
 }
@@ -126,16 +126,17 @@ display: flex;
 gap: 40px;
 align-items: center;
 
- можна використовувати margin-right: 40px для тега li у класі,
-для останього li використовуємо margin-right: 0 для обнулення відступів) 
-} */
+ /* можна використовувати margin-right: 40px для тега li у класі,
+для останього li використовуємо margin-right: 0 для обнулення відступів)  */
+} 
 
-/* .header-logo {
+
+.header-logo {
 padding: 24px 0;
 margin-right: 76px;
 } */
 
-/* .logo {
+.logo {
 font-family: "Raleway", sans-serif;
 font-weight: 700;
 font-size: 18px;
@@ -148,13 +149,13 @@ text-transform: uppercase;
 
 .header-logo .logo-studio {
 color: var(--navy-blue);
-}*/
+}
 
 .footer-logo .footer-studio {
 color: #F4F4FD;
 } 
 
-/* .nav-link {
+.nav-link {
 position: relative;
 display: block;
 color: var(--ocean);
@@ -171,17 +172,15 @@ transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 .nav-link:focus,
 .nav-link.current {
 color: var(--ocean);
-} */
+} 
 
-/* .nav-link.current {
+.nav-link.current {
 color: var(--ocean);
 position: relative;
 justify-content: center;
 
-} */
-
-/* .current:after { */
-/* .nav-link:after {
+} 
+.current:after .nav-link:after {
 position: absolute;
 content: "";
 left: 0;
@@ -198,13 +197,13 @@ transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
 .nav-link:focus:after, 
 .nav-link.current::after {
 opacity: 1;
-} */
+} 
 
-/* .contacts {
+ .contacts {
 font-style: normal;
 margin-left: auto;
 
-} */
+} 
 .contacts-list {
 display: flex;
 gap: 40px;
@@ -488,7 +487,6 @@ margin: 0;
 .footer-container{
 display: flex;
 align-items: baseline;
-
 
 }
 

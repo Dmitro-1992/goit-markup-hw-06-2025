@@ -1,0 +1,105 @@
+.team {
+    background-color: var(--cloud);
+    padding: 96px 0;
+}
+.team-container {
+min-width: 264px;
+}
+
+
+.team-div-padding {
+    padding: 32px 0;
+    transition: box-shadow 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+    ;
+    /* border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px; */
+}
+.our-team {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.11;
+    text-align: center;
+    letter-spacing: 0.02em;
+    text-transform: capitalize;
+    margin-bottom: 72px;
+}
+.team-title {
+    text-align: center;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+.team-text {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 8px;
+
+}
+.team-list {
+display: flex;
+ align-items: center;
+justify-content: flex-start;
+flex-direction: column;
+gap: 72px;
+}
+
+.team-item {
+    background-color: var(--white);
+    border-radius: 0 0 4px 4px;
+    border: 1px solid var(--white);
+    box-shadow: 0px 1px 6px rgba(46, 47, 66, 0.08),
+        0px 1px 1px rgba(46, 47, 66, 0.16),
+        0px 2px 1px rgba(46, 47, 66, 0.08);
+
+}
+
+.social-networks-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 24px;
+}
+.social-networks-link {
+    background-color: var(--iris);
+    fill: var(--cloud);
+    border-radius: 50%;
+    max-width: 100%;
+    min-height: 100%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.social-networks-link:hover,
+.social-networks-link:focus {
+    background-color: var(--ocean);
+    fill: var(--cloud);
+ }
+
+@media screen and (min-width: 768px) {
+.team-container {
+padding: 0 108px;
+}
+
+.team-list {
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+gap: 24px;
+}
+  .team-item {
+  width: calc((100% - 24px) / 2);
+  }
+}
+
+@media screen and (min-width: 1158px) {
+.team-container {
+        padding: 0 15px;
+    }
+    .team-item {
+   width: calc((100% - 72px) / 4);
+ }
+}

@@ -1,5 +1,6 @@
-
-
+.advantages {
+padding: 96px 0 96px;
+}
 .advantages-icon{
 display: none;
 
@@ -11,7 +12,6 @@ display: none;
     justify-content: flex-start; */
     flex-wrap: wrap;
     gap: 72px;
-    padding-top: 96px;
     height: 100%;
 
 }
@@ -76,6 +76,7 @@ text-align: left;
     display: block;
     width: calc((100% - 3 * 24px) / 4)
 }
+
 .advantages-icon {
     display: flex;
 
@@ -91,4 +92,5 @@ text-align: left;
     background-color: var(--cloud);
     margin-bottom: 8px;
 }
+
 }
